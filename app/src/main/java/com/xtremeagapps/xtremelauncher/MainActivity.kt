@@ -6,6 +6,7 @@ import android.appwidget.AppWidgetManager
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
@@ -160,6 +161,9 @@ private fun XtremeLauncherRoot(
     var actionTargetApp by remember { mutableStateOf<AppInfo?>(null) }
 
     var verticalDragAccum by remember { mutableFloatStateOf(0f) }
+
+    // Keep launcher home screen active when user presses Back
+    BackHandler(enabled = true) { }
 
     Box(
         modifier = Modifier

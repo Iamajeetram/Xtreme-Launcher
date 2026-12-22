@@ -5,6 +5,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import androidx.core.content.ContextCompat
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.xtremeagapps.xtremelauncher.core.AppRepository
@@ -73,7 +74,7 @@ class LauncherViewModel(application: Application) : AndroidViewModel(application
             addDataScheme("package")
         }
         runCatching {
-            getApplication<Application>().registerReceiver(packageReceiver, filter)
+            ContextCompat.registerReceiver(getApplication(), packageReceiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
         }
     }
 
