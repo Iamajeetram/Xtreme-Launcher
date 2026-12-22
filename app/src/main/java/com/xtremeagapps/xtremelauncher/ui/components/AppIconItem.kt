@@ -47,10 +47,10 @@ fun iconShapeFor(option: IconShapeOption): Shape = when (option) {
     IconShapeOption.CIRCLE -> CircleShape
     IconShapeOption.ROUNDED -> RoundedCornerShape(14.dp)
     IconShapeOption.TEARDROP -> RoundedCornerShape(
-        topStart = 50,
-        topEnd = 50,
-        bottomStart = 50,
-        bottomEnd = 12
+        topStartPercent = 50,
+        topEndPercent = 50,
+        bottomStartPercent = 50,
+        bottomEndPercent = 12
     )
 }
 
