@@ -165,7 +165,7 @@ fun AppDrawerSheet(
                     )
                     Spacer(modifier = Modifier.width(12.dp))
                     Text(
-                        text = "Search Google for "${query.trim()}"",
+                        text = "Search Google for '${query.trim()}'",
                         color = Color.White,
                         fontSize = 15.sp,
                         fontWeight = FontWeight.Medium
